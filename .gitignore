@@ -26,3 +26,9 @@ Thumbs.db
 # GenLayer
 .genvm/
 *.genvm-cache
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example

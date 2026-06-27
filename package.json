@@ -3,8 +3,15 @@
   "version": "1.0.0",
   "description": "GenLayer Intelligent Contract providing AI Reasoning-as-a-Service for any blockchain via decentralized multi-node consensus.",
   "keywords": [
-    "genlayer", "intelligent-contract", "blockchain",
-    "ai", "coprocessor", "consensus", "web3", "defi", "oracle"
+    "genlayer",
+    "intelligent-contract",
+    "blockchain",
+    "ai",
+    "coprocessor",
+    "consensus",
+    "web3",
+    "defi",
+    "oracle"
   ],
   "homepage": "https://studio.genlayer.com/?import-contract=0x059FA132Eb972ab0268350AF2aD010DE6ba9b25e",
   "repository": {
@@ -16,6 +23,11 @@
     "dev": "npx serve frontend/",
     "start": "npx serve frontend/",
     "deploy:netlify": "netlify deploy --prod --dir frontend/",
-    "deploy:vercel": "vercel --prod"
+    "deploy:vercel": "vercel --prod",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.105.0"
   }
 }
